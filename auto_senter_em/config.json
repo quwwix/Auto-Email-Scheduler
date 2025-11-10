@@ -1,0 +1,10 @@
+{
+  "messages": ["Dont forget to check your email for the latest updates!"],
+  "time": "09:00",
+  "sender": "sender@gmail.com",
+  "receiver": "receiver@hmail.com",
+  "subject": "Daily Reminder",
+  "password": "password1234567890"
+}
+
+
